@@ -1,1 +1,1 @@
-# odin-recipes
+This project is a basic HTML website of recipes. Part of Project Odin.
